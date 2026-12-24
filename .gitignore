@@ -1,0 +1,17 @@
+# Local settings and generated output
+.env
+*.log
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+cdk.out/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.pem
+*.key
+dist/
+*.tfplan
